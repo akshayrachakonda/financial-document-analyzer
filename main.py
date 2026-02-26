@@ -73,7 +73,7 @@ async def analyze_financial_document(
             try:
                 os.remove(file_path)
             except:
-                pass  # Ignore cleanup errors
+                pass  
 
 if __name__ == "__main__":
     import uvicorn

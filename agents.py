@@ -6,7 +6,7 @@ load_dotenv()
 
 from crewai import Agent, LLM
 
-# Initialize Gemini LLM
+
 llm = LLM(
     model="gemini/gemini-1.5-flash",
     temperature=0.2
